@@ -1,73 +1,37 @@
-<p align = "center">
-<a href="#"><img style="margin: 0 auto" width="70%" height="auto" src="https://miro.medium.com/max/1360/0*7Q3yvSIv_t0ioJ-Z.gif" height="175px" /></a>
-</p>
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif"
-        width="30px">, I'm Aayush</h1>
-<h3 align="center">I'm a Final year BTech ICT student at DAIICT</h3>
+# Hi, I'm Aayush 👋
 
+Software Development Engineer at **Amazon** in Seattle. I've worked on LLMs, data pipelines and automation, and I like algorithms and vibe coding.
 
-## 🙋‍♂️ About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/aayush-brahmbhatt/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Specialist-03A89E?style=flat-square)](https://codeforces.com/profile/I.can.Do.It)
+[![Email](https://img.shields.io/badge/Email-444444?style=flat-square)](mailto:aayushbrahmbhatt03@gmail.com)
+[![YouTube](https://img.shields.io/badge/YouTube-CC0000?style=flat-square)](https://www.youtube.com/channel/UCV6hcCAQFE4kFs9wODhb97g)
 
-- 🔭 I’m currently working on a Machine Learning project
-- 🌱 I’m currently learning Deep Learning
-- 📫 How to reach me: aayushbrahmbhatt03@gmail.com
-- 😄 Pronouns: He/Him
+## Experience
 
+| When | Where | What |
+| :--- | :--- | :--- |
+| Jan&nbsp;2026&nbsp;– now | **Amazon** | Software Development Engineer |
+| Jun&nbsp;– Sep&nbsp;2025 | **Amazon** | Software Development Engineer Intern: LLMs and LLMOps |
+| Dec&nbsp;2023&nbsp;– Jul&nbsp;2024 | **UnifyApps** | Product Engineer: CI/CD, monitoring with Fluentd and OpenSearch, Salesforce and HubSpot integrations |
+| May&nbsp;– Jul&nbsp;2023 | **Flits** | Software Engineer Intern: Python backend moving data to AWS S3 with Celery |
+| May&nbsp;– Aug&nbsp;2022 | **Teksun** | Machine Learning Engineer Intern: customer churn prediction |
 
-## 🚀 Languages and Tools:
-<p align="center"> 
-<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/1200px-C_Programming_Language.svg.png height='40' weight='40'/>
-  <img src=https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1200px-ISO_C%2B%2B_Logo.svg.png  height='40' weight='40'/>
-  <img src=https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1200px-Python-logo-notext.svg.png height='40' weight='40'/>
-   <a href="https://getbootstrap.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/bootstrap.png"/> </a> 
-  <img src=https://github.com/shantanutyagi67/shantanutyagi67/blob/main/matlab.png  height='40' weight='40'/>
-  <img src=https://github.com/edent/SuperTinyIcons/blob/master/images/svg/html5.svg height='40' weight='40'/>
-  <img src=https://cdn.345tool.com/public/logos/css-formatter-logo.png height='40'  weight='40'/> 
-  <img src=https://github.com/edent/SuperTinyIcons/blob/master/images/svg/javascript.svg height='40' weight='40'/>
-  <img src=https://github.com/edent/SuperTinyIcons/blob/master/images/svg/react.svg height='40' weight='40'/>
-  <img src=https://www.postgresql.org/media/img/about/press/elephant.png height='40' weight='40'/>
-  <img src=https://upload.wikimedia.org/wikipedia/en/thumb/3/30/Java_programming_language_logo.svg/1200px-Java_programming_language_logo.svg.png height='40' weight='40'/>
+**Education:** Master of Computer Science, North Carolina State University · BTech in Information and Communication Technology, Dhirubhai Ambani University (DA-IICT)
 
-</p>
+## Projects
 
-<!-- [![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#)  [![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#) [![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#) [![Nodejs Badge](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#) [![GraphQL Badge](https://img.shields.io/badge/-GraphQl-e535ab?style=for-the-badge&labelColor=black&logo=node.js&logoColor=e535ab)](#) -->
-<br />
+- **[Linkify](https://github.com/aayushbrahmbhatt/Linkify)**: a professional networking site with posts, connections and a resume builder, made as a group project. React and Firebase. [Live site](https://linkify-5fe79.web.app/)
+- **[Fake News Faux Real](https://github.com/aayushbrahmbhatt/Fake-News-Faux-Real)**: a web app that classifies news articles as real or fake, with scrapers for four news sites. Python, Flask and scikit-learn.
+- **[LDPC decoders](https://github.com/aayushbrahmbhatt/Decoders-for-LDPC-codes)**: hard and soft decision decoders for the BEC and BSC channels. MATLAB.
 
-<p align="center">
-    <a href="https://github.com/aayushbrahmbhatt/github-readme-streak-stats">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Aayush Brahmbhatt's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=aayushbrahmbhatt&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
-</p>
+## Tools
 
-## 📊 My Github Stats
+- **Languages:** Python, Java, C++, C, JavaScript, SQL
+- **Cloud and data:** AWS, Terraform, OpenSearch, Celery, PostgreSQL
+- **Machine learning:** LLMs, scikit-learn, Pandas, NumPy
+- **Web:** React, Flask, Firebase
 
-<br />
-<a href="https://github.com/aayushbrahmbhatt>/github-readme-stats"><img alt="aayushbrahmbhatt's Github Stats"
-        src="https://github-readme-stats.vercel.app/api?username=aayushbrahmbhatt&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-<a href="https://github.com/aayushbrahmbhatt>/github-readme-stats"><img alt="aayushbrambhatt's Top Languages"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=aayushbrahmbhatt&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
-<br />
-<b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience
-or skill level.
+## Competitive programming
 
-
-<br />
-
-<br />
-
-## Connect with me:
-
-<p align="left">
-
-<a href = "https://www.linkedin.com/in/aayush-brahmbhatt-65881520b/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
-<a href = "https://www.youtube.com/channel/UCV6hcCAQFE4kFs9wODhb97g"><img src="https://img.icons8.com/color/48/000000/youtube-play.png"/></a>
-
-</p>
-
-## ❤ Views and Followers
-<a href="https://github.com/Meghna-DAS/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=aayushbrambhatt">
-</a>
-<a href="https://github.com/aayushbrahmbhatt?tab=followers"><img
-        src="https://img.shields.io/github/followers/aayushbrahmbhatt?label=Followers&style=social"
-        alt="GitHub Badge"></a>
+I've solved 800+ problems on [Codeforces](https://codeforces.com/profile/I.can.Do.It) and reached Specialist.
